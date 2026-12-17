@@ -1,0 +1,8 @@
+{
+  "name": "oha-tv",
+  "version": "1.0.0",
+  "description": "A simple remote-friendly launcher for Oha.online on TizenBrew",
+  "packageType": "app",
+  "appName": "Oha TV",
+  "appPath": "app/index.html"
+}
